@@ -1,4 +1,14 @@
 {
+  "banner": "",
+  "snow": true,
+  "home": {
+    "badge": "Season 2 · Now live",
+    "title": "Your city.",
+    "titleAccent": "Your story.",
+    "text": "Build your name in Southland. Run a business, join a crew, or keep the streets safe."
+  },
+  "store": "",
+  "media": [],
   "news": [
     {
       "id": "welcome",
@@ -19,7 +29,6 @@
       "body": "We've made a few changes to the server rules.\n\n## What changed\n- New-life rule clarified\n- Combat logging is now a permanent ban\n- Updated rules for robberies and hostage situations\n\nThe full list is on the **Rules** page."
     }
   ],
-
   "rules": [
     {
       "section": "General",
@@ -48,25 +57,41 @@
       ]
     }
   ],
-
   "community": {
     "discordInvite": "https://discord.gg/southlandroleplay",
     "discordGuildId": "",
     "about": "Southland Roleplay is a serious roleplay community built around realistic jobs, a player-run economy and story-driven crime.",
     "stats": [
-      { "label": "Whitelist", "value": "Open" },
-      { "label": "Max players", "value": "64" },
-      { "label": "Founded", "value": "2026" }
+      {
+        "label": "Whitelist",
+        "value": "Open"
+      },
+      {
+        "label": "Max players",
+        "value": "128"
+      },
+      {
+        "label": "Founded",
+        "value": "2026"
+      }
     ],
     "staff": [
-      { "name": "Stunna!", "role": "Founders" },
-      { "name": "Bear2Low", "role": "Founders" }
+      {
+        "name": "Adxtti",
+        "role": "Owner"
+      },
+      {
+        "name": "Staff member",
+        "role": "Admin"
+      }
     ],
     "socials": [
-      { "label": "Discord", "url": "https://discord.gg/southlandroleplay" }
+      {
+        "label": "Discord",
+        "url": "https://discord.gg/southlandroleplay"
+      }
     ]
   },
-
   "support": {
     "faq": [
       {
