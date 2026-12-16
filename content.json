@@ -68,7 +68,7 @@
       },
       {
         "label": "Max players",
-        "value": "128"
+        "value": "64"
       },
       {
         "label": "Founded",
@@ -77,13 +77,13 @@
     ],
     "staff": [
       {
-        "name": "Adxtti",
-        "role": "Owner"
+        "name": "Stunna!",
+        "role": "Founder"
       },
       {
-        "name": "Staff member",
-        "role": "Admin"
-      }
+        "name": "Bear2Low!",
+        "role": "Founder"
+      },
     ],
     "socials": [
       {
