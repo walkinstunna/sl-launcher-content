@@ -1,0 +1,92 @@
+{
+  "news": [
+    {
+      "id": "welcome",
+      "category": "Announcement",
+      "date": "2026-12-16",
+      "title": "Welcome to Southland Roleplay",
+      "image": "",
+      "summary": "The SL Client is live. Here's everything you need to get started.",
+      "body": "Welcome to **Southland Roleplay**! This launcher is now the easiest way to join the city.\n\n## Getting started\n- Make sure GTA V for PC and FiveM are installed\n- Read the rules on the **Rules** page\n- Join our Discord to get whitelisted\n\nSee you in the city."
+    },
+    {
+      "id": "guidelines",
+      "category": "Server information",
+      "date": "2026-12-09",
+      "title": "Server guidelines update",
+      "image": "",
+      "summary": "We've updated the roleplay and combat rules. Please read them before your next session.",
+      "body": "We've made a few changes to the server rules.\n\n## What changed\n- New-life rule clarified\n- Combat logging is now a permanent ban\n- Updated rules for robberies and hostage situations\n\nThe full list is on the **Rules** page."
+    }
+  ],
+
+  "rules": [
+    {
+      "section": "General",
+      "items": [
+        "Be respectful to every player and staff member.",
+        "No hate speech, racism or harassment, in character or out of character.",
+        "Do not exploit bugs or glitches. Report them to staff.",
+        "English only in voice and text chat."
+      ]
+    },
+    {
+      "section": "Roleplay",
+      "items": [
+        "Stay in character at all times while in the city.",
+        "No RDM (random deathmatch) or VDM (vehicle deathmatch).",
+        "Value your life: act as if your character's life matters.",
+        "New-life rule: you forget the events that led to your character's death."
+      ]
+    },
+    {
+      "section": "Combat and crime",
+      "items": [
+        "Combat logging (leaving to avoid a situation) is not allowed.",
+        "Robberies need at least 4 police on duty.",
+        "No more than 6 people per criminal group in one scene."
+      ]
+    }
+  ],
+
+  "community": {
+    "discordInvite": "https://discord.gg/southlandroleplay",
+    "discordGuildId": "",
+    "about": "Southland Roleplay is a serious roleplay community built around realistic jobs, a player-run economy and story-driven crime.",
+    "stats": [
+      { "label": "Whitelist", "value": "Open" },
+      { "label": "Max players", "value": "128" },
+      { "label": "Founded", "value": "2026" }
+    ],
+    "staff": [
+      { "name": "Adxtti", "role": "Owner" },
+      { "name": "Staff member", "role": "Admin" }
+    ],
+    "socials": [
+      { "label": "Discord", "url": "https://discord.gg/southlandroleplay" }
+    ]
+  },
+
+  "support": {
+    "faq": [
+      {
+        "q": "How do I get whitelisted?",
+        "a": "Join our Discord and open a whitelist application in the applications channel. Staff usually reply within 48 hours."
+      },
+      {
+        "q": "The launcher says FiveM isn't installed",
+        "a": "Install FiveM from fivem.net and open it once so it can finish setting up. Then press Play again."
+      },
+      {
+        "q": "I'm stuck on loading or handshaking",
+        "a": "Close FiveM completely, clear the FiveM cache (FiveM Application Data > data > cache, keep the game folder), and try again."
+      },
+      {
+        "q": "How do I report a player?",
+        "a": "Open a ticket in our Discord with a clip and the time it happened."
+      }
+    ],
+    "contactText": "Still need help? Open a ticket in our Discord and a staff member will help you.",
+    "contactUrl": "https://discord.gg/southlandroleplay"
+  }
+}
